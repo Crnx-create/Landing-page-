@@ -1,0 +1,1810 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wanderlust Travels | Explore the World</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Custom gradient animation */
+      @keyframes gradientBackground {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      .hero-gradient {
+        background: linear-gradient(300deg, #38b2ac, #0ea5e9, #6366f1, #8b5cf6);
+        background-size: 240% 240%;
+        animation: gradientBackground 12s ease infinite;
+      }
+
+      .page-transition {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeIn 0.6s ease forwards;
+      }
+
+      @keyframes fadeIn {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .destination-card:hover .destination-img {
+        transform: scale(1.05);
+        transition: transform 0.5s ease;
+      }
+
+      .testimonial-card {
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease;
+      }
+
+      .testimonial-card:hover {
+        transform: translateY(-10px);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-3 flex justify-between items-center"
+      >
+        <a href="#home" class="page-link flex items-center space-x-2">
+          <i class="fas fa-globe-americas text-teal-500 text-2xl"></i>
+          <span class="font-bold text-xl text-gray-800"
+            >Wanderlust<span class="text-teal-500">Travels</span></span
+          >
+        </a>
+
+        <nav class="hidden md:flex space-x-8">
+          <a
+            href="#home"
+            class="page-link text-gray-600 hover:text-teal-500 font-medium"
+            >Home</a
+          >
+          <a
+            href="#destinations"
+            class="page-link text-gray-600 hover:text-teal-500 font-medium"
+            >Destinations</a
+          >
+          <a
+            href="#packages"
+            class="page-link text-gray-600 hover:text-teal-500 font-medium"
+            >Packages</a
+          >
+          <a
+            href="#about"
+            class="page-link text-gray-600 hover:text-teal-500 font-medium"
+            >About</a
+          >
+          <a
+            href="#contact"
+            class="page-link text-gray-600 hover:text-teal-500 font-medium"
+            >Contact</a
+          >
+        </nav>
+
+        <button id="mobile-menu-btn" class="md:hidden text-gray-600">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+        <div class="flex flex-col py-4 px-4">
+          <a href="#home" class="page-link py-2 px-4 hover:bg-gray-100 rounded"
+            >Home</a
+          >
+          <a
+            href="#destinations"
+            class="page-link py-2 px-4 hover:bg-gray-100 rounded"
+            >Destinations</a
+          >
+          <a
+            href="#packages"
+            class="page-link py-2 px-4 hover:bg-gray-100 rounded"
+            >Packages</a
+          >
+          <a href="#about" class="page-link py-2 px-4 hover:bg-gray-100 rounded"
+            >About</a
+          >
+          <a
+            href="#contact"
+            class="page-link py-2 px-4 hover:bg-gray-100 rounded"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Container -->
+    <main id="page-container">
+      <!-- Home Page -->
+      <div id="home" class="page active">
+        <!-- Hero Section -->
+        <section class="hero-gradient text-white py-16 md:py-24">
+          <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">
+              Experience the World Like Never Before
+            </h1>
+            <p class="text-xl max-w-2xl mx-auto mb-8">
+              Embark on unforgettable journeys to the world's most breathtaking
+              destinations with our expertly crafted tours.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+              <a
+                href="#destinations"
+                class="page-link bg-white text-teal-600 hover:bg-teal-50 font-bold py-3 px-6 rounded-full transition duration-300"
+                >Explore Destinations</a
+              >
+              <a
+                href="#packages"
+                class="page-link bg-transparent border-2 border-white hover:bg-white/20 font-bold py-3 px-6 rounded-full transition duration-300"
+                >Special Offers</a
+              >
+            </div>
+          </div>
+        </section>
+
+        <!-- Video Tour Section -->
+        <section class="py-16 bg-gray-50">
+          <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <h2 class="text-3xl font-bold mb-4">
+                Get Inspired by Our Adventures
+              </h2>
+              <p class="text-gray-600">
+                Discover why thousands of travelers choose us for their dream
+                vacations every year.
+              </p>
+            </div>
+
+            <div class="rounded-xl overflow-hidden shadow-xl max-w-4xl mx-auto">
+              <div class="aspect-w-16 aspect-h-9 bg-gray-200">
+                <video
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  controls
+                  poster="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop"
+                  class="w-full"
+                >
+                  <source
+                    src="AdobeStock_417734397_Video_HD_Preview.mp4"
+                    type="video/mp4"
+                  />
+                  <track kind="captions" src="#" srclang="en" />
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+              <div class="text-center">
+                <div class="flex justify-center mb-4">
+                  <div class="bg-teal-100 rounded-full p-4">
+                    <i class="fas fa-map-marked-alt text-teal-600 text-3xl"></i>
+                  </div>
+                </div>
+                <h3 class="font-bold text-xl mb-2">200+ Destinations</h3>
+                <p class="text-gray-600">
+                  Explore breathtaking locations across all continents.
+                </p>
+              </div>
+              <div class="text-center">
+                <div class="flex justify-center mb-4">
+                  <div class="bg-blue-100 rounded-full p-4">
+                    <i class="fas fa-user-check text-blue-600 text-3xl"></i>
+                  </div>
+                </div>
+                <h3 class="font-bold text-xl mb-2">50,000+ Travelers</h3>
+                <p class="text-gray-600">
+                  Join our community of satisfied explorers.
+                </p>
+              </div>
+              <div class="text-center">
+                <div class="flex justify-center mb-4">
+                  <div class="bg-violet-100 rounded-full p-4">
+                    <i class="fas fa-medal text-violet-600 text-3xl"></i>
+                  </div>
+                </div>
+                <h3 class="font-bold text-xl mb-2">Award Winning</h3>
+                <p class="text-gray-600">
+                  Recognized as the best in travel experiences.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Destinations Preview -->
+        <section id="destinations-preview" class="py-16">
+          <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <h2 class="text-3xl font-bold mb-4">Popular Destinations</h2>
+              <p class="text-gray-600">
+                Discover our travelers' favorite spots around the globe.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div
+                class="destination-card bg-white rounded-xl shadow-md overflow-hidden"
+              >
+                <div class="h-48 overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1549144511-f099e773c147?auto=format&fit=crop&w=500"
+                    alt="Santorini, Greece"
+                    class="destination-img w-full h-full object-cover"
+                  />
+                </div>
+                <div class="p-5">
+                  <h3 class="font-bold text-lg mb-1">Santorini, Greece</h3>
+                  <div class="flex items-center text-sm text-gray-500 mb-3">
+                    <i class="fas fa-map-marker-alt mr-1 text-teal-500"></i>
+                    Mediterranean Sea
+                  </div>
+                  <p class="text-gray-600 text-sm mb-3">
+                    Experience the white-washed beauty of the Greek islands with
+                    stunning sunset views.
+                  </p>
+                  <div class="flex justify-between items-center">
+                    <span class="font-bold text-lg">From $1,499</span>
+                    <a
+                      href="#destinations"
+                      class="page-link text-teal-500 hover:text-teal-700 font-medium"
+                      >Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="destination-card bg-white rounded-xl shadow-md overflow-hidden"
+              >
+                <div class="h-48 overflow-hidden">
+                  <img
+                    src="download.jpg"
+                    alt="Kyoto, Japan"
+                    class="destination-img w-full h-full object-cover"
+                  />
+                </div>
+                <div class="p-5">
+                  <h3 class="font-bold text-lg mb-1">Kyoto, Japan</h3>
+                  <div class="flex items-center text-sm text-gray-500 mb-3">
+                    <i class="fas fa-map-marker-alt mr-1 text-teal-500"></i>
+                    Kansai Region
+                  </div>
+                  <p class="text-gray-600 text-sm mb-3">
+                    Explore ancient temples, traditional gardens, and vibrant
+                    cherry blossoms.
+                  </p>
+                  <div class="flex justify-between items-center">
+                    <span class="font-bold text-lg">From $1,799</span>
+                    <a
+                      href="#destinations"
+                      class="page-link text-teal-500 hover:text-teal-700 font-medium"
+                      >Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="destination-card bg-white rounded-xl shadow-md overflow-hidden"
+              >
+                <div class="h-48 overflow-hidden">
+                  <img
+                    src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=500"
+                    alt="Machu Picchu, Peru"
+                    class="destination-img w-full h-full object-cover"
+                  />
+                </div>
+                <div class="p-5">
+                  <h3 class="font-bold text-lg mb-1">Machu Picchu, Peru</h3>
+                  <div class="flex items-center text-sm text-gray-500 mb-3">
+                    <i class="fas fa-map-marker-alt mr-1 text-teal-500"></i>
+                    Andes Mountains
+                  </div>
+                  <p class="text-gray-600 text-sm mb-3">
+                    Journey to the legendary lost city of the Incas high in the
+                    Andes.
+                  </p>
+                  <div class="flex justify-between items-center">
+                    <span class="font-bold text-lg">From $1,899</span>
+                    <a
+                      href="#destinations"
+                      class="page-link text-teal-500 hover:text-teal-700 font-medium"
+                      >Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="destination-card bg-white rounded-xl shadow-md overflow-hidden"
+              >
+                <div class="h-48 overflow-hidden">
+                  <img
+                    src="download (1).jpg"
+                    alt="Serengeti, Tanzania"
+                    class="destination-img w-full h-full object-cover"
+                  />
+                </div>
+                <div class="p-5">
+                  <h3 class="font-bold text-lg mb-1">Serengeti, Tanzania</h3>
+                  <div class="flex items-center text-sm text-gray-500 mb-3">
+                    <i class="fas fa-map-marker-alt mr-1 text-teal-500"></i>
+                    East Africa
+                  </div>
+                  <p class="text-gray-600 text-sm mb-3">
+                    Witness the great migration in the vast savannahs of
+                    Tanzania.
+                  </p>
+                  <div class="flex justify-between items-center">
+                    <span class="font-bold text-lg">From $2,399</span>
+                    <a
+                      href="#destinations"
+                      class="page-link text-teal-500 hover:text-teal-700 font-medium"
+                      >Details</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-center mt-12">
+              <a
+                href="#destinations"
+                class="page-link bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-8 rounded-full inline-flex items-center transition duration-300"
+              >
+                View All Destinations <i class="fas fa-arrow-right ml-2"></i>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-16 bg-gray-100">
+          <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+              <h2 class="text-3xl font-bold mb-4">Traveler Stories</h2>
+              <p class="text-gray-600">
+                Hear what our adventurers have to say about their experiences.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div class="testimonial-card bg-white p-6 rounded-xl">
+                <div class="flex items-center mb-4">
+                  <div
+                    class="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16"
+                  ></div>
+                  <div class="ml-4">
+                    <h4 class="font-bold">Michael Rodriguez</h4>
+                    <p class="text-teal-500 text-sm">Italy Explorer</p>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">
+                  "The Venice tour exceeded all expectations. Our guide was
+                  knowledgeable and passionate, and the accommodations were
+                  perfect!"
+                </p>
+                <div class="flex text-yellow-400">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+
+              <div class="testimonial-card bg-white p-6 rounded-xl">
+                <div class="flex items-center mb-4">
+                  <div
+                    class="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16"
+                  ></div>
+                  <div class="ml-4">
+                    <h4 class="font-bold">Sarah Johnson</h4>
+                    <p class="text-teal-500 text-sm">Thailand Adventurer</p>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">
+                  "Our trip to Thailand was magical. Every detail was perfectly
+                  arranged, allowing us to fully immerse ourselves in the
+                  culture."
+                </p>
+                <div class="flex text-yellow-400">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+              </div>
+
+              <div class="testimonial-card bg-white p-6 rounded-xl">
+                <div class="flex items-center mb-4">
+                  <div
+                    class="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16"
+                  ></div>
+                  <div class="ml-4">
+                    <h4 class="font-bold">Thomas Kim</h4>
+                    <p class="text-teal-500 text-sm">Peru Trekker</p>
+                  </div>
+                </div>
+                <p class="text-gray-600 mb-4">
+                  "Machu Picchu was the highlight, but the entire Peruvian
+                  journey was incredible. This company knows how to create
+                  unforgettable experiences."
+                </p>
+                <div class="flex text-yellow-400">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Destinations Page -->
+      <div id="destinations" class="page hidden">
+        <div class="pt-24 pb-16 bg-teal-600 text-white">
+          <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold mb-4">Explore Our Destinations</h1>
+            <p class="text-lg max-w-3xl">
+              Discover over 200 breathtaking locations across all seven
+              continents, carefully selected to create unforgettable travel
+              experiences.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-16">
+          <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+              <div class="md:col-span-4">
+                <div class="sticky top-24 bg-white p-6 rounded-xl shadow-md">
+                  <h2 class="text-xl font-bold mb-4">Filter Destinations</h2>
+                  <div class="mb-6">
+                    <h3 class="font-bold mb-3">By Region</h3>
+                    <div class="space-y-2">
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="region"
+                          value="Europe"
+                          class="rounded text-teal-500"
+                          checked
+                        />
+                        <span class="ml-2">Europe</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="region"
+                          value="Asia"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">Asia</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="region"
+                          value="North America"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">North America</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="region"
+                          value="South America"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">South America</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="region"
+                          value="Africa"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">Africa</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="region"
+                          value="Oceania"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">Oceania</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="mb-6">
+                    <h3 class="font-bold mb-3">By Interest</h3>
+                    <div class="space-y-2">
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="interest"
+                          value="Beach & Relaxation"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">Beach & Relaxation</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="interest"
+                          value="Adventure & Trekking"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">Adventure & Trekking</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="interest"
+                          value="Cultural Exploration"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">Cultural Exploration</span>
+                      </label>
+                      <label class="flex items-center">
+                        <input
+                          type="checkbox"
+                          name="interest"
+                          value="Wildlife Safari"
+                          class="rounded text-teal-500"
+                        />
+                        <span class="ml-2">Wildlife Safari</span>
+                      </label>
+                    </div>
+                  </div>
+
+                  <div>
+                    <h3 class="font-bold mb-3">Price Range</h3>
+                    <input
+                      type="range"
+                      id="price-range"
+                      min="500"
+                      max="5000"
+                      value="5000"
+                      class="w-full mb-2"
+                    />
+                    <div class="flex justify-between text-sm text-gray-600">
+                      <span>$500</span>
+                      <span id="current-price">$5000</span>
+                      <span>$5000+</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="md:col-span-8">
+                <div
+                  id="destinations-container"
+                  class="grid grid-cols-1 lg:grid-cols-2 gap-6"
+                >
+                  <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-56 overflow-hidden">
+                      <img
+                        src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600"
+                        alt="Paris, France"
+                        class="destination-img w-full h-full object-cover"
+                      />
+                    </div>
+                    <div class="p-5">
+                      <div class="flex justify-between items-start">
+                        <div>
+                          <h3 class="font-bold text-xl">Paris, France</h3>
+                          <p class="text-gray-500 flex items-center">
+                            <i
+                              class="fas fa-map-marker-alt mr-1 text-teal-500"
+                            ></i>
+                            Europe
+                          </p>
+                        </div>
+                        <span
+                          class="text-white bg-teal-500 py-1 px-3 rounded-full text-sm font-bold"
+                          >$1,299+</span
+                        >
+                      </div>
+                      <p class="my-4 text-gray-600">
+                        The City of Light awaits with its iconic landmarks,
+                        world-class cuisine, and artistic treasures.
+                      </p>
+                      <div class="flex justify-between">
+                        <a
+                          href="#"
+                          class="text-teal-500 font-medium hover:text-teal-700"
+                          >View Details</a
+                        >
+                        <div class="flex text-yellow-400 text-sm">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star-half-alt"></i>
+                          <span class="ml-1 text-gray-500">(213)</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-56 overflow-hidden">
+                      <img
+                        src="https://images.unsplash.com/photo-1543832923-44667a44c804?auto=format&fit=crop&w=600"
+                        alt="Amalfi Coast, Italy"
+                        class="destination-img w-full h-full object-cover"
+                      />
+                    </div>
+                    <div class="p-5">
+                      <div class="flex justify-between items-start">
+                        <div>
+                          <h3 class="font-bold text-xl">Amalfi Coast, Italy</h3>
+                          <p class="text-gray-500 flex items-center">
+                            <i
+                              class="fas fa-map-marker-alt mr-1 text-teal-500"
+                            ></i>
+                            Europe
+                          </p>
+                        </div>
+                        <span
+                          class="text-white bg-teal-500 py-1 px-3 rounded-full text-sm font-bold"
+                          >$1,599+</span
+                        >
+                      </div>
+                      <p class="my-4 text-gray-600">
+                        Dramatic cliffs, colorful villages, and sparkling
+                        Mediterranean waters create Italy's most picturesque
+                        coastline.
+                      </p>
+                      <div class="flex justify-between">
+                        <a
+                          href="#"
+                          class="text-teal-500 font-medium hover:text-teal-700"
+                          >View Details</a
+                        >
+                        <div class="flex text-yellow-400 text-sm">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <span class="ml-1 text-gray-500">(184)</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-56 overflow-hidden">
+                      <img
+                        src="Cappadocia, Turkey's ancient cave dwellings and stone churches are romantically lit at night_.jpg"
+                        alt="Cappadocia, Turkey"
+                        class="destination-img w-full h-full object-cover"
+                      />
+                    </div>
+                    <div class="p-5">
+                      <div class="flex justify-between items-start">
+                        <div>
+                          <h3 class="font-bold text-xl">Cappadocia, Turkey</h3>
+                          <p class="text-gray-500 flex items-center">
+                            <i
+                              class="fas fa-map-marker-alt mr-1 text-teal-500"
+                            ></i>
+                            Asia Minor
+                          </p>
+                        </div>
+                        <span
+                          class="text-white bg-teal-500 py-1 px-3 rounded-full text-sm font-bold"
+                          >$1,199+</span
+                        >
+                      </div>
+                      <p class="my-4 text-gray-600">
+                        Discover otherworldly landscapes with fairy chimneys,
+                        cave dwellings, and incredible hot air balloon
+                        experiences.
+                      </p>
+                      <div class="flex justify-between">
+                        <a
+                          href="#"
+                          class="text-teal-500 font-medium hover:text-teal-700"
+                          >View Details</a
+                        >
+                        <div class="flex text-yellow-400 text-sm">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star-half-alt"></i>
+                          <span class="ml-1 text-gray-500">(132)</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-56 overflow-hidden">
+                      <img
+                        src="Moraine Lake.jpg"
+                        alt="Banff, Canada"
+                        class="destination-img w-full h-full object-cover"
+                      />
+                    </div>
+                    <div class="p-5">
+                      <div class="flex justify-between items-start">
+                        <div>
+                          <h3 class="font-bold text-xl">Banff National Park</h3>
+                          <p class="text-gray-500 flex items-center">
+                            <i
+                              class="fas fa-map-marker-alt mr-1 text-teal-500"
+                            ></i>
+                            Canada
+                          </p>
+                        </div>
+                        <span
+                          class="text-white bg-teal-500 py-1 px-3 rounded-full text-sm font-bold"
+                          >$1,899+</span
+                        >
+                      </div>
+                      <p class="my-4 text-gray-600">
+                        Majestic Canadian Rockies featuring turquoise lakes,
+                        glaciers, and endless outdoor adventures.
+                      </p>
+                      <div class="flex justify-between">
+                        <a
+                          href="#"
+                          class="text-teal-500 font-medium hover:text-teal-700"
+                          >View Details</a
+                        >
+                        <div class="flex text-yellow-400 text-sm">
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <i class="fas fa-star"></i>
+                          <span class="ml-1 text-gray-500">(198)</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- More destination cards would go here -->
+                </div>
+
+                <div class="mt-12 flex justify-center">
+                  <nav class="inline-flex">
+                    <a
+                      href="#"
+                      class="py-2 px-4 bg-teal-500 text-white rounded-l-lg font-medium"
+                      >1</a
+                    >
+                    <a
+                      href="#"
+                      class="py-2 px-4 bg-white hover:bg-gray-100 text-gray-600 font-medium"
+                      >2</a
+                    >
+                    <a
+                      href="#"
+                      class="py-2 px-4 bg-white hover:bg-gray-100 text-gray-600 font-medium"
+                      >3</a
+                    >
+                    <a
+                      href="#"
+                      class="py-2 px-4 bg-white hover:bg-gray-100 rounded-r-lg text-gray-600 font-medium"
+                      >Next</a
+                    >
+                  </nav>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Page -->
+      <div id="about" class="page hidden">
+        <div class="pt-24 pb-16 bg-blue-600 text-white">
+          <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold mb-4">About Wanderlust Travels</h1>
+            <p class="text-lg max-w-3xl">
+              Discover our story, our passion for travel, and the values that
+              guide our journeys.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-16">
+          <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto mb-16">
+              <h2 class="text-3xl font-bold text-center mb-4">
+                Our Journey Begins
+              </h2>
+              <div
+                class="aspect-w-16 aspect-h-9 rounded-xl overflow-hidden shadow-lg mb-8"
+              >
+                <div
+                  class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-64"
+                ></div>
+              </div>
+              <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                Founded in 2010 by travel enthusiasts Elena and Marco Sanchez,
+                Wanderlust Travels was born from a passion to connect people
+                with extraordinary destinations through meaningful experiences.
+                What started as a small travel blog documenting their adventures
+                quickly evolved into a mission to transform how people
+                experience the world.
+              </p>
+              <p class="text-gray-700 text-lg leading-relaxed">
+                Today, with a team of 75 passionate travel experts, we've
+                designed over 300 unique itineraries across every continent,
+                helping more than 25,000 travelers discover our beautiful planet
+                with authenticity and respect.
+              </p>
+            </div>
+
+            <div
+              class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center mb-16"
+            >
+              <div>
+                <h3 class="text-2xl font-bold mb-4">Our Philosophy</h3>
+                <p class="text-gray-700 mb-4">
+                  At Wanderlust Travels, we believe travel should be
+                  transformative, sustainable, and accessible. Our approach
+                  combines:
+                </p>
+                <ul class="space-y-3">
+                  <li class="flex">
+                    <i class="fas fa-leaf text-teal-500 mt-1 mr-3"></i>
+                    <span
+                      ><strong>Sustainable Tourism</strong> - Minimizing
+                      environmental impact and supporting conservation
+                      efforts</span
+                    >
+                  </li>
+                  <li class="flex">
+                    <i
+                      class="fas fa-hand-holding-heart text-teal-500 mt-1 mr-3"
+                    ></i>
+                    <span
+                      ><strong>Community Connection</strong> - Ensuring local
+                      communities benefit directly from tourism</span
+                    >
+                  </li>
+                  <li class="flex">
+                    <i class="fas fa-gem text-teal-500 mt-1 mr-3"></i>
+                    <span
+                      ><strong>Authentic Experiences</strong> - Going beyond
+                      tourist spots to discover the soul of each
+                      destination</span
+                    >
+                  </li>
+                  <li class="flex">
+                    <i class="fas fa-user-shield text-teal-500 mt-1 mr-3"></i>
+                    <span
+                      ><strong>Traveler Safety</strong> - Your security is our
+                      top priority on every journey</span
+                    >
+                  </li>
+                </ul>
+              </div>
+              <div class="flex justify-center">
+                <div class="relative">
+                  <div
+                    class="bg-gray-200 border-2 border-dashed rounded-xl w-full h-80"
+                  ></div>
+                  <div
+                    class="absolute -bottom-6 -right-6 bg-white shadow-xl rounded-lg overflow-hidden w-4/5"
+                  >
+                    <div class="flex p-4">
+                      <div
+                        class="bg-gray-200 border-2 border-dashed rounded-xl w-16 h-16"
+                      ></div>
+                      <div class="ml-4">
+                        <h4 class="font-bold">Marco Sanchez</h4>
+                        <p class="text-blue-500">Co-founder & Chief Explorer</p>
+                        <p class="text-gray-600 text-sm mt-1">
+                          "Travel changes perspectives and builds bridges
+                          between cultures."
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="py-12 bg-gray-100 rounded-xl mb-16">
+              <div class="max-w-5xl mx-auto px-4">
+                <h3 class="text-2xl font-bold text-center mb-8">
+                  Our Achievements
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                  <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">
+                      300+
+                    </div>
+                    <p>Unique Itineraries</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">25k</div>
+                    <p>Happy Travelers</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">14</div>
+                    <p>Industry Awards</p>
+                  </div>
+                  <div class="text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">98%</div>
+                    <p>Traveler Satisfaction</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-2xl font-bold text-center mb-8">
+                Join Our Team of Adventurers
+              </h3>
+              <p class="text-center max-w-2xl mx-auto text-gray-700 mb-12">
+                We're always looking for passionate individuals who share our
+                love for travel and commitment to excellence. Explore
+                opportunities to combine your career with your passion for
+                exploration.
+              </p>
+              <div class="text-center">
+                <a
+                  href="#contact"
+                  class="page-link bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-8 rounded-full inline-flex items-center transition duration-300"
+                >
+                  Contact Us <i class="fas fa-envelope ml-2"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Page -->
+      <div id="contact" class="page hidden">
+        <div class="pt-24 pb-16 bg-indigo-600 text-white">
+          <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-bold mb-4">Get in Touch</h1>
+            <p class="text-lg max-w-3xl">
+              We'd love to hear from you! Reach out for travel advice, special
+              requests, or any questions.
+            </p>
+          </div>
+        </div>
+
+        <div class="py-16">
+          <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+              <div class="lg:col-span-2">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                  <div class="p-6 md:p-8">
+                    <h2 class="text-2xl font-bold mb-6">Send us a message</h2>
+                    <form>
+                      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                          <label class="block text-gray-700 mb-2"
+                            >Your Name</label
+                          >
+                          <input
+                            type="text"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+                            placeholder="First and last name"
+                          />
+                        </div>
+                        <div>
+                          <label class="block text-gray-700 mb-2"
+                            >Email Address</label
+                          >
+                          <input
+                            type="email"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+                            placeholder="your@email.com"
+                          />
+                        </div>
+                      </div>
+
+                      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                          <label class="block text-gray-700 mb-2"
+                            >Phone Number</label
+                          >
+                          <input
+                            type="tel"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+                            placeholder="(123) 456-7890"
+                          />
+                        </div>
+                        <div>
+                          <label class="block text-gray-700 mb-2"
+                            >Destination of Interest</label
+                          >
+                          <select
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+                          >
+                            <option>Select a destination</option>
+                            <option>Santorini, Greece</option>
+                            <option>Kyoto, Japan</option>
+                            <option>Machu Picchu, Peru</option>
+                            <option>Serengeti, Tanzania</option>
+                            <option>Other</option>
+                          </select>
+                        </div>
+                      </div>
+
+                      <div class="mb-6">
+                        <label class="block text-gray-700 mb-2"
+                          >Your Message</label
+                        >
+                        <textarea
+                          rows="5"
+                          class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+                          placeholder="Tell us more about your travel plans or ask a question"
+                        ></textarea>
+                      </div>
+
+                      <div class="mb-6">
+                        <label class="flex items-center">
+                          <input
+                            type="checkbox"
+                            class="rounded text-indigo-500"
+                          />
+                          <span class="ml-2 text-gray-700"
+                            >I agree to the Privacy Policy</span
+                          >
+                        </label>
+                      </div>
+
+                      <button
+                        type="submit"
+                        class="w-full bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300"
+                      >
+                        Send Message
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <div class="bg-white rounded-xl shadow-lg p-6 md:p-8">
+                  <h2 class="text-2xl font-bold mb-6">Contact Information</h2>
+
+                  <div class="space-y-6">
+                    <div>
+                      <div class="flex items-start">
+                        <div class="bg-indigo-100 p-3 rounded-lg">
+                          <i
+                            class="fas fa-map-marker-alt text-indigo-500 text-xl"
+                          ></i>
+                        </div>
+                        <div class="ml-4">
+                          <h4 class="font-bold text-lg">Our Headquarters</h4>
+                          <p class="text-gray-600 mt-1">
+                            123 Adventure Avenue<br />Traveler's Plaza<br />San
+                            Francisco, CA 94105
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="flex items-start">
+                        <div class="bg-indigo-100 p-3 rounded-lg">
+                          <i
+                            class="fas fa-phone-alt text-indigo-500 text-xl"
+                          ></i>
+                        </div>
+                        <div class="ml-4">
+                          <h4 class="font-bold text-lg">Call Us</h4>
+                          <p class="text-gray-600 mt-1">
+                            Toll-Free: 1-800-WANDER<br />Direct: (415) 123-4567
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="flex items-start">
+                        <div class="bg-indigo-100 p-3 rounded-lg">
+                          <i
+                            class="fas fa-envelope text-indigo-500 text-xl"
+                          ></i>
+                        </div>
+                        <div class="ml-4">
+                          <h4 class="font-bold text-lg">Email Us</h4>
+                          <p class="text-gray-600 mt-1">
+                            General: hello@wanderlust-travels.com<br />Support:
+                            support@wanderlust-travels.com
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <div class="flex items-start">
+                        <div class="bg-indigo-100 p-3 rounded-lg">
+                          <i
+                            class="fas fa-comments text-indigo-500 text-xl"
+                          ></i>
+                        </div>
+                        <div class="ml-4">
+                          <h4 class="font-bold text-lg">Chat with Us</h4>
+                          <p class="text-gray-600 mt-1">
+                            Available Mon-Fri, 9AM-6PM EST
+                          </p>
+                          <button
+                            class="mt-2 bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 px-4 rounded-lg transition duration-300"
+                          >
+                            Start Live Chat
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mt-8">
+                    <h4 class="font-bold text-lg mb-3">
+                      Follow Our Adventures
+                    </h4>
+                    <div class="flex space-x-3">
+                      <a
+                        href="#"
+                        class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-indigo-500 transition duration-300"
+                      >
+                        <i class="fab fa-facebook-f"></i>
+                      </a>
+                      <a
+                        href="#"
+                        class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-indigo-500 transition duration-300"
+                      >
+                        <i class="fab fa-twitter"></i>
+                      </a>
+                      <a
+                        href="#"
+                        class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-indigo-500 transition duration-300"
+                      >
+                        <i class="fab fa-instagram"></i>
+                      </a>
+                      <a
+                        href="#"
+                        class="w-10 h-10 bg-gray-800 text-white rounded-full flex items-center justify-center hover:bg-indigo-500 transition duration-300"
+                      >
+                        <i class="fab fa-youtube"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-8 bg-indigo-50 rounded-xl shadow-lg p-6 md:p-8">
+                  <h3 class="font-bold text-lg mb-3">Office Hours</h3>
+                  <ul class="space-y-3">
+                    <li class="flex justify-between">
+                      <span class="text-gray-600">Monday-Friday</span>
+                      <span class="font-medium">8:30AM - 6:00PM (EST)</span>
+                    </li>
+                    <li class="flex justify-between">
+                      <span class="text-gray-600">Saturday</span>
+                      <span class="font-medium">9:00AM - 4:00PM (EST)</span>
+                    </li>
+                    <li class="flex justify-between">
+                      <span class="text-gray-600">Sunday</span>
+                      <span class="font-medium">Closed</span>
+                    </li>
+                    <li
+                      class="flex justify-between pt-3 border-t border-indigo-100"
+                    >
+                      <span class="text-gray-600">Emergency (24/7)</span>
+                      <span class="font-medium text-indigo-600"
+                        >1-888-555-HELP</span
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- More pages (Packages, Terms, Privacy, etc.) would go here -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+          <div class="lg:col-span-2">
+            <a href="#" class="flex items-center space-x-2 mb-6">
+              <i class="fas fa-globe-americas text-teal-500 text-2xl"></i>
+              <span class="font-bold text-xl text-white"
+                >Wanderlust<span class="text-teal-500">Travels</span></span
+              >
+            </a>
+            <p class="text-gray-400 max-w-md mb-6">
+              Crafting unforgettable travel experiences since 2010. Our mission
+              is to connect you with the world in meaningful ways.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-teal-500 text-white rounded-full flex items-center justify-center transition duration-300"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-teal-500 text-white rounded-full flex items-center justify-center transition duration-300"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-teal-500 text-white rounded-full flex items-center justify-center transition duration-300"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-teal-500 text-white rounded-full flex items-center justify-center transition duration-300"
+              >
+                <i class="fab fa-pinterest"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-bold mb-6">Quick Links</h3>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#home"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#destinations"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Destinations</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#packages"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Travel Packages</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-bold mb-6">Support</h3>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >FAQs</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Terms of Service</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Travel Insurance</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="page-link text-gray-400 hover:text-teal-500 transition duration-300"
+                  >Cancellation Policy</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-bold mb-6">Newsletter</h3>
+            <p class="text-gray-400 mb-4">
+              Subscribe for travel inspiration and exclusive deals.
+            </p>
+            <form>
+              <div class="flex">
+                <input
+                  type="email"
+                  placeholder="Your email"
+                  class="px-4 py-3 bg-gray-800 border border-gray-700 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent w-full"
+                />
+                <button
+                  class="bg-teal-500 hover:bg-teal-600 text-white px-4 rounded-r-lg transition duration-300"
+                >
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </div>
+            </form>
+            <p class="text-gray-500 text-sm mt-3">
+              We respect your privacy. Unsubscribe at any time.
+            </p>
+          </div>
+        </div>
+
+        <div class="border-t border-gray-800 pt-8 mt-8">
+          <div class="flex flex-col md:flex-row justify-between items-center">
+            <p class="text-gray-500 text-sm">
+              &copy; 2023 Wanderlust Travels. All rights reserved.
+            </p>
+            <div class="mt-4 md:mt-0">
+              <img
+                src="https://via.placeholder.com/40x25?text=VISA"
+                alt="Visa"
+                class="inline-block ml-4 h-6"
+              />
+              <img
+                src="https://via.placeholder.com/40x25?text=MC"
+                alt="Mastercard"
+                class="inline-block ml-4 h-6"
+              />
+              <img
+                src="https://via.placeholder.com/40x25?text=AMEX"
+                alt="Amex"
+                class="inline-block ml-4 h-6"
+              />
+              <img
+                src="https://via.placeholder.com/40x25?text=PP"
+                alt="PayPal"
+                class="inline-block ml-4 h-6"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Destination data with extensive options
+      const destinations = [
+        // Europe - Cultural Exploration
+        {
+          id: 1,
+          title: "Paris, France",
+          region: "Europe",
+          interest: "Cultural Exploration",
+          price: 1299,
+          image:
+            "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600",
+          video: "https://example.com/paris.mp4",
+          description:
+            "Explore iconic landmarks like the Eiffel Tower and Louvre Museum.",
+        },
+        {
+          id: 2,
+          title: "Rome, Italy",
+          region: "Europe",
+          interest: "Cultural Exploration",
+          price: 1199,
+          image:
+            "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600",
+          video: "https://example.com/rome.mp4",
+          description:
+            "Discover ancient Roman history at the Colosseum and Vatican City.",
+        },
+
+        // Europe - Beach & Relaxation
+        {
+          id: 3,
+          title: "Amalfi Coast, Italy",
+          region: "Europe",
+          interest: "Beach & Relaxation",
+          price: 1599,
+          image:
+            "https://images.unsplash.com/photo-1543832923-44667a44c804?auto=format&fit=crop&w=600",
+          video: "https://example.com/amalfi.mp4",
+          description: "Stunning coastal views and luxurious seaside resorts.",
+        },
+        {
+          id: 4,
+          title: "Santorini, Greece",
+          region: "Europe",
+          interest: "Beach & Relaxation",
+          price: 1499,
+          image:
+            "https://images.unsplash.com/photo-1549144511-f099e773c147?auto=format&fit=crop&w=600",
+          video: "https://example.com/santorini.mp4",
+          description: "White-washed buildings with breathtaking sunset views.",
+        },
+
+        // Asia - Adventure & Trekking
+        {
+          id: 5,
+          title: "Himalayas, Nepal",
+          region: "Asia",
+          interest: "Adventure & Trekking",
+          price: 899,
+          image:
+            "https://images.unsplash.com/photo-1580655653885-65763b2597d0?auto=format&fit=crop&w=600",
+          video: "https://example.com/himalayas.mp4",
+          description: "Trek through the world's highest mountain range.",
+        },
+        {
+          id: 6,
+          title: "Bali, Indonesia",
+          region: "Asia",
+          interest: "Adventure & Trekking",
+          price: 1099,
+          image:
+            "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600",
+          video: "https://example.com/bali.mp4",
+          description: "Jungle treks, volcano hikes, and surfing adventures.",
+        },
+
+        // Africa - Wildlife Safari
+        {
+          id: 7,
+          title: "Serengeti, Tanzania",
+          region: "Africa",
+          interest: "Wildlife Safari",
+          price: 2399,
+          image:
+            "https://images.unsplash.com/photo-1591191164289-779ae1809adf?auto=format&fit=crop&w=600",
+          video: "https://example.com/serengeti.mp4",
+          description: "Witness the great migration in vast savannahs.",
+        },
+        {
+          id: 8,
+          title: "Kruger National Park, South Africa",
+          region: "Africa",
+          interest: "Wildlife Safari",
+          price: 1999,
+          image:
+            "https://images.unsplash.com/photo-1523800503107-5bc3ba2a6f81?auto=format&fit=crop&w=600",
+          video: "https://example.com/kruger.mp4",
+          description:
+            "See the Big Five in one of Africa's largest game reserves.",
+        },
+
+        // North America - All Interests
+        {
+          id: 9,
+          title: "Banff National Park, Canada",
+          region: "North America",
+          interest: "Adventure & Trekking",
+          price: 1899,
+          image:
+            "https://images.unsplash.com/photo-1542874989-8fa7fdb1dd7e?auto=format&fit=crop&w=600",
+          video: "https://example.com/banff.mp4",
+          description: "Majestic Canadian Rockies with turquoise lakes.",
+        },
+        {
+          id: 10,
+          title: "Maui, Hawaii",
+          region: "North America",
+          interest: "Beach & Relaxation",
+          price: 2199,
+          image:
+            "https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=600",
+          video: "https://example.com/maui.mp4",
+          description: "Pristine beaches and volcanic landscapes.",
+        },
+
+        // South America - Cultural & Adventure
+        {
+          id: 11,
+          title: "Machu Picchu, Peru",
+          region: "South America",
+          interest: "Cultural Exploration",
+          price: 1399,
+          image:
+            "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600",
+          video: "https://example.com/machupicchu.mp4",
+          description: "Ancient Inca city hidden in the Andes mountains.",
+        },
+        {
+          id: 12,
+          title: "Patagonia, Chile",
+          region: "South America",
+          interest: "Adventure & Trekking",
+          price: 1799,
+          image:
+            "https://images.unsplash.com/photo-1516690561769-a89da1ce01f5?auto=format&fit=crop&w=600",
+          video: "https://example.com/patagonia.mp4",
+          description:
+            "Dramatic landscapes perfect for hiking and exploration.",
+        },
+
+        // Oceania - All Interests
+        {
+          id: 13,
+          title: "Great Barrier Reef, Australia",
+          region: "Oceania",
+          interest: "Beach & Relaxation",
+          price: 2499,
+          image:
+            "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600",
+          video: "https://example.com/greatbarrier.mp4",
+          description:
+            "World's largest coral reef system for diving and snorkeling.",
+        },
+        {
+          id: 14,
+          title: "Queenstown, New Zealand",
+          region: "Oceania",
+          interest: "Adventure & Trekking",
+          price: 2099,
+          image:
+            "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=600",
+          video: "https://example.com/queenstown.mp4",
+          description: "Adventure capital with bungee jumping and ski resorts.",
+        },
+
+        // Budget Options
+        {
+          id: 15,
+          title: "Prague, Czech Republic",
+          region: "Europe",
+          interest: "Cultural Exploration",
+          price: 699,
+          image:
+            "https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=600",
+          video: "https://example.com/prague.mp4",
+          description: "Affordable European city with stunning architecture.",
+        },
+        {
+          id: 16,
+          title: "Hanoi, Vietnam",
+          region: "Asia",
+          interest: "Cultural Exploration",
+          price: 599,
+          image:
+            "https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=600",
+          video: "https://example.com/hanoi.mp4",
+          description:
+            "Rich history and delicious street food at great prices.",
+        },
+
+        // Luxury Options
+        {
+          id: 17,
+          title: "Maldives",
+          region: "Asia",
+          interest: "Beach & Relaxation",
+          price: 3999,
+          image:
+            "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=600",
+          video: "https://example.com/maldives.mp4",
+          description:
+            "Ultimate luxury with overwater bungalows and crystal waters.",
+        },
+        {
+          id: 18,
+          title: "Bora Bora, French Polynesia",
+          region: "Oceania",
+          interest: "Beach & Relaxation",
+          price: 4599,
+          image:
+            "https://images.unsplash.com/photo-1579199314058-b6d507427c09?auto=format&fit=crop&w=600",
+          video: "https://example.com/borabora.mp4",
+          description: "Iconic tropical paradise with stunning lagoons.",
+        },
+      ];
+
+      // Page navigation logic
+      document.addEventListener("DOMContentLoaded", function () {
+        // Initialize filter functionality
+        initFilters();
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        mobileMenuBtn.addEventListener("click", function () {
+          mobileMenu.classList.toggle("hidden");
+        });
+
+        // Page navigation with smooth animations
+        const pageLinks = document.querySelectorAll(".page-link");
+        const pages = document.querySelectorAll(".page");
+
+        function navigateToPage(pageId) {
+          // Hide all pages
+          pages.forEach((page) => {
+            page.classList.add("hidden");
+            page.classList.remove("active");
+          });
+
+          // Show the selected page
+          const targetPage = document.getElementById(pageId);
+          if (targetPage) {
+            targetPage.classList.remove("hidden");
+            targetPage.classList.add("active", "page-transition");
+
+            // Handle mobile menu
+            mobileMenu.classList.add("hidden");
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+          }
+        }
+
+        // Filter initialization
+        function initFilters() {
+          const regionCheckboxes = document.querySelectorAll(
+            'input[name="region"]'
+          );
+          const interestCheckboxes = document.querySelectorAll(
+            'input[name="interest"]'
+          );
+          const priceRange = document.getElementById("price-range");
+
+          // Add event listeners
+          regionCheckboxes.forEach((checkbox) => {
+            checkbox.addEventListener("change", filterDestinations);
+          });
+
+          interestCheckboxes.forEach((checkbox) => {
+            checkbox.addEventListener("change", filterDestinations);
+          });
+
+          priceRange.addEventListener("input", filterDestinations);
+
+          // Initial filter
+          filterDestinations();
+        }
+
+        // Filter destinations based on selections
+        function filterDestinations() {
+          const selectedRegions = Array.from(
+            document.querySelectorAll('input[name="region"]:checked')
+          ).map((cb) => cb.value);
+          const selectedInterests = Array.from(
+            document.querySelectorAll('input[name="interest"]:checked')
+          ).map((cb) => cb.value);
+          const maxPrice = document.getElementById("price-range").value;
+
+          const filtered = destinations.filter((dest) => {
+            return (
+              (selectedRegions.length === 0 ||
+                selectedRegions.includes(dest.region)) &&
+              (selectedInterests.length === 0 ||
+                selectedInterests.includes(dest.interest)) &&
+              dest.price <= maxPrice
+            );
+          });
+
+          renderDestinations(filtered);
+        }
+
+        // Render filtered destinations
+        function renderDestinations(destinations) {
+          const container = document.getElementById("destinations-container");
+          container.innerHTML = "";
+
+          destinations.forEach((dest) => {
+            const card = document.createElement("div");
+            card.className =
+              "bg-white rounded-xl shadow-md overflow-hidden destination-card";
+            card.innerHTML = `
+                        <div class="h-56 overflow-hidden relative group">
+                            <img src="${dest.image}" alt="${dest.title}" class="w-full h-full object-cover">
+                            <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                <source src="${dest.video}" type="video/mp4">
+                            </video>
+                        </div>
+                        <div class="p-5">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <h3 class="font-bold text-xl">${dest.title}</h3>
+                                    <p class="text-gray-500 flex items-center">
+                                        <i class="fas fa-map-marker-alt mr-1 text-teal-500"></i>
+                                        ${dest.region}
+                                    </p>
+                                </div>
+                                <span class="text-white bg-teal-500 py-1 px-3 rounded-full text-sm font-bold">${dest.price}+</span>
+                            </div>
+                            <p class="my-4 text-gray-600">${dest.description}</p>
+                            <div class="flex justify-between">
+                                <a href="#" class="text-teal-500 font-medium hover:text-teal-700">View Details</a>
+                                <div class="flex text-yellow-400 text-sm">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span class="ml-1 text-gray-500">(213)</span>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+            container.appendChild(card);
+          });
+        }
+
+        // Add click event to all navigation links
+        pageLinks.forEach((link) => {
+          link.addEventListener("click", function (e) {
+            const href = this.getAttribute("href");
+            if (href.startsWith("#")) {
+              e.preventDefault();
+              const pageId = href.substring(1);
+              navigateToPage(pageId);
+
+              // Update URL hash
+              window.location.hash = pageId;
+            }
+          });
+        });
+
+        // Initial page load - show home or hash page
+        if (window.location.hash) {
+          navigateToPage(window.location.hash.substring(1));
+        } else {
+          navigateToPage("home");
+        }
+      });
+    </script>
+  </body>
+</html>
